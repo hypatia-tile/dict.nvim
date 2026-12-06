@@ -74,7 +74,7 @@ dict -h 127.0.0.1 -d wiktionary hello > tests/fixtures/wiktionary-hello.txt
 
 ## Steps
 
-- [ ] **Step 1 — `:Dict` prints raw output.** `lua/dict/init.lua` with
+- [x] **Step 1 — `:Dict` prints raw output.** `lua/dict/init.lua` with
   `setup(opts)` and the `databases` and `host` options;
   `lua/dict/backend.lua` with `define(word, dbs, cb)` running `dict` once per
   database, in order, and passing the combined text (or an error) to `cb`;
