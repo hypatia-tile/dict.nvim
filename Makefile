@@ -12,7 +12,8 @@ NVIM_FLAGS := --headless --noplugin
 MINIMAL_INIT := tests/minimal_init.lua
 TEST_COMMAND := PlenaryBustedDirectory tests/ { minimal_init = '$(MINIMAL_INIT)' }
 DICT_SETUP := lua require('dict').setup()
-DICT_COMMAND := Dict hello
+search_word ?= hello
+DICT_COMMAND := Dict $(search_word)
 
 .PHONY: test dict xdg-dirs
 
