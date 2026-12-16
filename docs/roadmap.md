@@ -82,7 +82,7 @@ dict -h 127.0.0.1 -d wiktionary hello > tests/fixtures/wiktionary-hello.txt
   options; `define` calls `cb` once with every database's text, in order (a
   test against the server, skipped without it). This is the step after which
   hypatia-tile/dotfiles-mac#287 can load the plugin.
-- [ ] **Step 2 — Parse into sections.** `lua/dict/parse.lua` turns `dict`'s
+- [x] **Step 2 — Parse into sections.** `lua/dict/parse.lua` turns `dict`'s
   output into a list of `{ db, name, lines }`, one per definition, dropping
   the `N definitions found` lines. Tests on captured fixtures: WordNet, a
   Wiktionary entry with several definitions, an empty result.
